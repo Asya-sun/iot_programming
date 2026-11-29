@@ -10,7 +10,6 @@
 #define OLED_H 64
 #define OLED_PAGES 8
 
-// Структура для "грязного" прямоугольника (пригодится для DMA и dirty rects)
 struct render_area {
     uint8_t start_col;
     uint8_t end_col;

@@ -1,6 +1,6 @@
 #include "gpio_ctrl.h"
 
-// Здесь задаем физические пины. 
+// Здесь задаем физические пины
 const uint PIN_MAP[NUM_PINS] = {6, 7, 8, 9, 10, 11, 12, 13};
 
 pin_state_t pins[NUM_PINS];

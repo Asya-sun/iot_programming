@@ -36,6 +36,8 @@ pico_sdk_init()
 # Add executable. Default name is the project name, version 0.1
 
 add_executable(second_lab main.c )
+pico_enable_stdio_usb(second_lab 1)
+pico_enable_stdio_uart(second_lab 0)
 
 pico_generate_pio_header(second_lab ${CMAKE_CURRENT_LIST_DIR}/encoder.pio)
 
